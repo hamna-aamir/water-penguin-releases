@@ -39,7 +39,7 @@ and change your settings.
 - He cheers you on with a message that fits your day, like *"Last bottle! You're almost there 🎉"*
 
 ### ⏰ Smart timing, no settings
-- Pip **works out when to remind you** from your goal, bottle size and working hours
+- Pip **works out when to remind you** from how much water you still need and the time you have left
 - Fall behind and he checks in **more often**; get ahead and he **relaxes**
 - Tap **Later** and he comes back a little sooner each time
 - Reach your goal and he **stops reminding you** for the rest of the day
