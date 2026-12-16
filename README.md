@@ -8,6 +8,15 @@ Pip sits in a widget on your desktop and waddles in with a water bottle when it'
 Tell him when you've had a sip or finished your bottle, and he'll cheer you on.
 Skip your water and he gets sad.
 
+## Download
+
+### ⬇️ [Download Water Penguin (DMG)](https://github.com/hamna-aamir/water-penguin-releases/releases/latest/download/WaterPenguin.dmg)
+
+This link always gets the newest version. Every version and what changed is on the
+[Releases](https://github.com/hamna-aamir/water-penguin-releases/releases) page.
+
+Needs macOS 12 or newer. Works on Apple silicon and Intel Macs.
+
 ## Features
 
 ### 🐧 Pip lives on your desktop
@@ -40,15 +49,6 @@ Skip your water and he gets sad.
 - Starts by itself when you log in
 - **Updates itself**: Pip asks before installing a new version, and your water and settings are kept
 - Works on Apple silicon and Intel Macs, macOS 12 or newer
-
-## Download
-
-### ⬇️ [Download Water Penguin (DMG)](https://github.com/hamna-aamir/water-penguin-releases/releases/latest/download/WaterPenguin.dmg)
-
-This link always gets the newest version. Every version and what changed is on the
-[Releases](https://github.com/hamna-aamir/water-penguin-releases/releases) page.
-
-Needs macOS 12 or newer. Works on Apple silicon and Intel Macs.
 
 ## Install
 
