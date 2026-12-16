@@ -47,7 +47,7 @@ and change your settings.
 ### <img src="bottle.svg" height="22" alt=""> Tracks water by the bottle
 - Pick your bottle size (250 ml to 1 L) or enter your own
 - Set a daily goal from 1 L to 4 L
-- A row of bottles shows what you've finished, the one in use, and what's left: *750 ml / 2 L · bottle 2/3*
+- A row of bottles shows what you've finished, the one in use, and what's left: *750 ml / 2 L · on bottle 2/3*
 - Only finished bottles count, so your total is never a guess
 - The 💧 in your menu bar shows your total for the day
 - Undo a bottle you logged by mistake
