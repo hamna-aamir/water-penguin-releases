@@ -8,8 +8,10 @@ Skip your water and he gets sad.
 
 ## Download
 
-**[Download the latest version](https://github.com/hamna-aamir/water-penguin-releases/releases/latest)**:
-get `WaterPenguin.dmg` from the newest release.
+### ⬇️ [Download Water Penguin (DMG)](https://github.com/hamna-aamir/water-penguin-releases/releases/latest/download/WaterPenguin.dmg)
+
+This link always gets the newest version. Every version and what changed is on the
+[Releases](https://github.com/hamna-aamir/water-penguin-releases/releases) page.
 
 Needs macOS 12 or newer. Works on Apple silicon and Intel Macs.
 
