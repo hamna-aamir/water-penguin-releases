@@ -31,7 +31,7 @@ Needs macOS 12 or newer. Works on Apple silicon and Intel Macs.
 - When your bottle is empty, he reminds you to **refill it**
 - Choose how often: every 20, 30, 45, 60 or 90 minutes
 
-### 🥤 Tracks water by the bottle
+### <img src="bottle.svg" height="22" alt=""> Tracks water by the bottle
 - Pick your bottle size (250 ml to 1 L) or enter your own
 - Set a daily goal from 1 L to 4 L
 - A row of bottles shows what you've finished, the one in use, and what's left
