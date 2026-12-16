@@ -8,6 +8,39 @@ Pip sits in a widget on your desktop and waddles in with a water bottle when it'
 Tell him when you've had a sip or finished your bottle, and he'll cheer you on.
 Skip your water and he gets sad.
 
+## Features
+
+### 🐧 Pip lives on your desktop
+- A little widget with Pip in his pink hat and scarf, in a snowy scene
+- Tap Pip to pet him, drag the widget anywhere
+- Shrink it to a **mini widget** that shows how much you've drunk
+- Keep it above your windows, or let it sit behind them
+
+### 💧 Reminders that waddle in
+- Every so often Pip **walks onto your screen holding a water bottle**
+- Tell him you **drank some** or **finished your bottle**, or tap **Later**
+- When your bottle is empty, he reminds you to **refill it**
+- Choose how often: every 20, 30, 45, 60 or 90 minutes
+
+### 🍼 Tracks water by the bottle
+- Pick your bottle size (250 ml to 1 L) or enter your own
+- Set a daily goal from 1 L to 4 L
+- A row of bottles shows what you've finished, the one in use, and what's left
+- The 💧 in your menu bar shows your total for the day
+- Undo a bottle you logged by mistake
+
+### 😊 Pip has feelings
+- He **smiles** after every drink and is **overjoyed** when you reach your goal
+- He gets **thirsty**, then **sad**, the longer you go without water
+- He's sad until your first drink of the day, and when you tap Later
+- At night he rests, so no sad faces outside your waking hours
+
+### ⚙️ Set and forget
+- Set your waking hours, so Pip only reminds you when you're up
+- Starts by itself when you log in
+- **Updates itself**: Pip asks before installing a new version, and your water and settings are kept
+- Works on Apple silicon and Intel Macs, macOS 12 or newer
+
 ## Download
 
 ### ⬇️ [Download Water Penguin (DMG)](https://github.com/hamna-aamir/water-penguin-releases/releases/latest/download/WaterPenguin.dmg)
