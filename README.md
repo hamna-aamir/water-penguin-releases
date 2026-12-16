@@ -30,18 +30,25 @@ and change your settings.
 - A little widget with Pip in his pink hat and scarf, in a snowy scene
 - Tap Pip to pet him, drag the widget anywhere
 - Shrink it to a **mini widget** that shows how much you've drunk
-- Keep it above your windows, or let it sit behind them
+- It floats above your windows, so Pip never gets lost behind them
 
 ### 💧 Reminders that waddle in
 - Every so often Pip **walks onto your screen holding a water bottle**
 - Tell him you **drank some** or **finished your bottle**, or tap **Later**
 - When your bottle is empty, he reminds you to **refill it**
-- Choose how often: every 20, 30, 45, 60 or 90 minutes
+- He cheers you on with a message that fits your day, like *"Last bottle! You're almost there 🎉"*
+
+### ⏰ Smart timing, no settings
+- Pip **works out when to remind you** from your goal, bottle size and working hours
+- Fall behind and he checks in **more often**; get ahead and he **relaxes**
+- Tap **Later** and he comes back a little sooner each time
+- Reach your goal and he **stops reminding you** for the rest of the day
 
 ### <img src="bottle.svg" height="22" alt=""> Tracks water by the bottle
 - Pick your bottle size (250 ml to 1 L) or enter your own
 - Set a daily goal from 1 L to 4 L
-- A row of bottles shows what you've finished, the one in use, and what's left
+- A row of bottles shows what you've finished, the one in use, and what's left: *750 ml / 2 L · bottle 2/3*
+- Only finished bottles count, so your total is never a guess
 - The 💧 in your menu bar shows your total for the day
 - Undo a bottle you logged by mistake
 
@@ -49,10 +56,11 @@ and change your settings.
 - He **smiles** after every drink and is **overjoyed** when you reach your goal
 - He gets **thirsty**, then **sad**, the longer you go without water
 - He's sad until your first drink of the day, and when you tap Later
-- At night he rests, so no sad faces outside your waking hours
+- Outside your working hours he rests, so no sad faces at night
 
 ### ⚙️ Set and forget
-- Set your waking hours, so Pip only reminds you when you're up
+- A quick **welcome screen** sets everything up the first time you open it
+- Set your **working hours**, so Pip only reminds you while you're working
 - Starts by itself when you log in (untick **Start at login** in the 💧 menu to stop that)
 - **Updates itself**: Pip asks before installing a new version, and your water and settings are kept
 
