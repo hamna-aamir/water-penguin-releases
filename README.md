@@ -8,14 +8,21 @@ Pip sits in a widget on your desktop and waddles in with a water bottle when it'
 Tell him when you've had a sip or finished your bottle, and he'll cheer you on.
 Skip your water and he gets sad.
 
-## Download
+## Download and install
 
 ### ⬇️ [Download Water Penguin (DMG)](https://github.com/hamna-aamir/water-penguin-releases/releases/latest/download/WaterPenguin.dmg)
 
-This link always gets the newest version. Every version and what changed is on the
-[Releases](https://github.com/hamna-aamir/water-penguin-releases/releases) page.
-
 Needs macOS 12 or newer. Works on Apple silicon and Intel Macs.
+
+1. Open `WaterPenguin.dmg` and drag **Water Penguin** into **Applications**.
+2. Open it. macOS says it can't check the app, because it's a free app and not from the App Store.
+   Click **Done**.
+3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to
+   WaterPenguin. Confirm with your password.
+   (On macOS 12 to 14 you can instead right-click the app, choose **Open**, then **Open** again.)
+
+You only need to do this once. Then look for **💧** in your menu bar: that's where you log water
+and change your settings.
 
 ## Features
 
@@ -46,27 +53,8 @@ Needs macOS 12 or newer. Works on Apple silicon and Intel Macs.
 
 ### ⚙️ Set and forget
 - Set your waking hours, so Pip only reminds you when you're up
-- Starts by itself when you log in
+- Starts by itself when you log in (untick **Start at login** in the 💧 menu to stop that)
 - **Updates itself**: Pip asks before installing a new version, and your water and settings are kept
-- Works on Apple silicon and Intel Macs, macOS 12 or newer
-
-## Install
-
-1. Open `WaterPenguin.dmg` and drag **Water Penguin** into **Applications**.
-2. Open it. macOS says it can't check the app, because it's a free app and not from the App Store.
-   Click **Done**.
-3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to
-   WaterPenguin. Confirm with your password.
-   (On macOS 12 to 14 you can instead right-click the app, choose **Open**, then **Open** again.)
-
-You only need to do this once.
-
-## Using it
-
-- Look for **💧** in the menu bar. From there you can log water and change the reminder time,
-  bottle size, daily goal and waking hours.
-- Water Penguin starts by itself when you log in. Untick **Start at login** in the 💧 menu to stop that.
-- Tap Pip to pet him. Drag the widget to move it.
 
 ## Updates
 
