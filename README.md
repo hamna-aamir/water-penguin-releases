@@ -1,4 +1,6 @@
-# Water Penguin 🐧💧
+<p align="center"><img src="pip.png" alt="Pip the penguin" width="220"></p>
+
+<h1 align="center">Water Penguin 🐧💧</h1>
 
 A little Mac app that reminds you to drink water, with Pip the penguin.
 
