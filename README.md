@@ -29,7 +29,7 @@ and change your settings.
 ### 🐧 Pip lives on your desktop
 - A little widget with Pip in his pink hat and scarf, in a snowy scene
 - Tap Pip to pet him, drag the widget anywhere
-- Shrink it to a **mini widget** that shows how much you've drunk
+- Shrink it to a **mini widget** that shows which bottle you're on
 - It floats above your windows, so Pip never gets lost behind them
 
 ### 💧 Reminders that waddle in
@@ -37,26 +37,30 @@ and change your settings.
 - Tell him you **drank some** or **finished your bottle**, or tap **Later**
 - When your bottle is empty, he reminds you to **refill it**
 - He cheers you on with a message that fits your day, like *"Last bottle! You're almost there 🎉"*
+- Near the end of your day he says *"Last sips of the day! 🌙"*
 
 ### ⏰ Smart timing, no settings
 - Pip **works out when to remind you** from how much water you still need and the time you have left
 - Fall behind and he checks in **more often**; get ahead and he **relaxes**
+- He gives you **20 minutes to settle in** after you open your Mac before his first reminder
+- He keeps reminding you until you **finish your bottle**
 - Tap **Later** and he comes back a little sooner each time
 - Reach your goal and he **stops reminding you** for the rest of the day
 
 ### <img src="bottle.svg" height="22" alt=""> Tracks water by the bottle
 - Pick your bottle size (250 ml to 1 L) or enter your own
 - Set a daily goal from 1 L to 4 L
-- A row of bottles shows what you've finished, the one in use, and what's left: *750 ml / 2 L · on bottle 2/3*
+- A row of bottles shows what you've finished, the one in use, and what's left: *Goal 2 L · on bottle 2/3*
 - Only finished bottles count, so your total is never a guess
-- The 💧 in your menu bar shows your total for the day
+- The 💧 in your menu bar shows which bottle you're on: *💧 On bottle 2/3*
 - Undo a bottle you logged by mistake
 
 ### 😊 Pip has feelings
 - He **smiles** after every drink and is **overjoyed** when you reach your goal
 - He gets **thirsty**, then **sad**, the longer you go without water
 - He's sad until your first drink of the day, and when you tap Later
-- Outside your working hours he rests, so no sad faces at night
+- Outside your working hours he **sleeps**, with closed eyes and floating z's, so no sad faces at night
+- At night the widget shows how your day went, like *1/2 bottles done*, with a kind word: *"Good effort today! 🌙"*
 
 ### ⚙️ Set and forget
 - A quick **welcome screen** sets everything up the first time you open it
